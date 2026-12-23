@@ -2,7 +2,7 @@
 
 Playtime tracking with zero storage of its own — `/playtime [player]` shows a
 player's total hours, rank and current session, `/tophours [page]` shows the
-leaderboard of who played the most. For Paper/Purpur 1.21.x, Java 21.
+leaderboard of who played the most. For Paper/Purpur 26.4 and 26.4.1, Java 25.
 
 ## Why another playtime plugin?
 
@@ -89,7 +89,7 @@ top:
 mvn -B -DskipTests package   # -> target/Playtime-1.0.0.jar
 ```
 
-Requires Java 21. Built against paper-api 1.21.11.
+Requires JDK 25 to build. Built against paper-api 26.4.
 
 ## Source code
 
